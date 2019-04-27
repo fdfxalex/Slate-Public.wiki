@@ -1,1 +1,1 @@
-Welcome to the Slate-Public wiki!
+Welcome to the Documentation for Slate
