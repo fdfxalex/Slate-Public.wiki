@@ -22,10 +22,16 @@
     * Timeline
     * Content Browser
     * File List
+    * Toolbar
+    * Rendering Settings
+    * Layer Settings
   * Application
     * Style Editor
+    * Log
+    * IO Settings
+    * Preferences
 * Image Windows
-  * Main Viewport
+  * Main Window
   * Animation Preview
 
 
