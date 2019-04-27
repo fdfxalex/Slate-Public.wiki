@@ -1,4 +1,4 @@
-**[About](https://github.com/fdfxalex/Slate-Public/wiki/about_slate)**
+**[About](https://github.com/fdfxalex/Slate-Public/wiki/About)**
 
 **Getting Started**
 
