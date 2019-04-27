@@ -2,6 +2,10 @@
 
 **Getting Started**
 
+**Features**
+
+
+
 **User Interface**
 * Overview
 * Menu Bar
@@ -17,5 +21,11 @@
 
 
 **Walkthroughs**
+* Beginner - Creating your first Flipbook
+* Beginner - Creating Optical Flow Texture Sheets
+* Intermediate - Using the Devolver
+* Advanced - Multi-Layered output
+* Advanced - Adding lighting to Smoke
+* Advanced - Adding custom Layer Renderers
 
 **Update Notes**
