@@ -34,8 +34,8 @@
 
 **Walkthroughs**
 * Beginner
-  * Beginner - Creating your first Flipbook
-  * Beginner - Creating Optical Flow Texture Sheets
+  * Creating your first Flipbook
+  * Creating Optical Flow Texture Sheets
 * Intermediate
   * Using the Devolver
 * Advanced
