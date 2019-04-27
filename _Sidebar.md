@@ -7,7 +7,7 @@
 **Updating**
 
 **User Interface**
-* **Overview**
+* **General**
 * **Menu Bar**
   * Top Menu Detail
 * **Panels**
