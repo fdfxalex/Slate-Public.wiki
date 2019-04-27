@@ -7,25 +7,25 @@
 **Updating**
 
 **User Interface**
-* Overview
-* Menu Bar
+* **Overview**
+* **Menu Bar**
   * Top Menu Detail
-* Panels
-  * Image Editing
+* **Panels**
+  * **Image Editing**
     * Layout
     * Transformation
     * Color Edit
     * Alpha Edit
     * Filters
     * Shader Edit
-  * Project
+  * **Project**
     * Timeline
     * Content Browser
     * File List
     * Toolbar
     * Rendering Settings
     * Layer Settings
-  * Application
+  * **Application**
     * Style Editor
     * Log
     * IO Settings
@@ -39,12 +39,12 @@
 
 
 **Walkthroughs**
-* Beginner
+* **Beginner**
   * Creating your first Flipbook
   * Creating Optical Flow Texture Sheets
-* Intermediate
+* **Intermediate**
   * Using the Devolver
-* Advanced
+* **Advanced**
   * Multi-Layered output
   * Adding lighting to Smoke
   * Adding custom Layer Renderers
