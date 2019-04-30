@@ -61,3 +61,9 @@ The channel/source to drive the effect
 * Red - Use the image's Red channel
 * Green
 * Blue
+
+### Apply to
+* None - no effect
+* Alpha - Apply effect to alpha channel only
+* RGB - effect will darken the colours of the image
+* RGBA - The effect will darken the image and also affect the alpha channel.
