@@ -8,7 +8,7 @@
 
 **User Interface**
 * **[General](https://github.com/fdfxalex/Slate-Public/wiki/ui_general)**
-* **[[Menu Bar|Main-Menu/#file-menu]]**
+* **[[Menu Bar|Main-Menu]]**
   * Top Menu Detail
 * **Panels**
   * **Image Editing**
