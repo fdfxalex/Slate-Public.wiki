@@ -39,7 +39,7 @@ Enable snapping rotation angles.
 
 ### Anchor Point
 The position to base transformations around. Default is the center.
-*Please note, if you have no transformations applied to your image, this setting will not appear to take effect. It is relevant once a transformation takes place.
+*Please note, if you have no transformations applied to your image, this setting will not appear to take effect. It is relevant once a transformation takes place.*
 
 _If you would like to scale from a corner, you can use this interface to set the anchor point to one of the images corners_
 
