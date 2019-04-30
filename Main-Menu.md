@@ -62,7 +62,7 @@ Loads the default, factory settings for Slate. Ignores any custom Default .slt f
 Opens the folder where "SlateSettings.ini" can be found in Windows Explorer.
 
 ### Go to Folder
-###_This feature is contextual - if a folder is not found, a "SET" prefix will be applied, prompting the user to define the target folder.__
+_This feature is contextual - if a folder is not found, a "SET" prefix will be applied, prompting the user to define the target folder._
 On click, the corresponding folder will be opened in Windows Explorer.
 
 ### Filters
