@@ -16,7 +16,7 @@
   * [[Help|Main-Menu#help-menu]]
 * **Panels**
   * **Image Editing**
-    * Layout
+    * [[Layout|Layout]]
     * Transformation
     * Color Edit
     * Alpha Edit
