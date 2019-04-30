@@ -87,3 +87,24 @@ Reset the layout to the default.
 
 ### Window list
 The window menu presents a list of all available windows to toggle visibility for. These are saved between sessions.
+
+
+***
+
+# [About](#about-menu)
+### Show Info
+Displays the necessary information for the current build.
+
+### Show Splash Screen
+Display the splash screen (which includes most-recent files, current build data, and start up tips.
+
+
+***
+
+# [Help](#help-menu)
+### Check for Updates
+Check with the server for update patches available.
+
+Updates require an internet connection. 
+
+If an update patch is found, Slate will automatically close and install the update. No installation or additional license updates are required.
