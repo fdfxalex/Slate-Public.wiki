@@ -79,3 +79,11 @@ The folder for Slate to look for Custom Shaders, on program initialization.
 
 ### User Presets 
 
+***
+
+# [Window](#window-menu)
+### Reset UI
+Reset the layout to the default.
+
+### Window list
+The window menu presents a list of all available windows to toggle visibility for. These are saved between sessions.
