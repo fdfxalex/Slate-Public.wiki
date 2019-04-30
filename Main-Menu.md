@@ -37,6 +37,8 @@ Save the current project to file. Will not export textures.
 ## Save As
 Save the current project as a new file name (if already on disk)
 
+
+_These features are considered legacy and will be removed in future versions_
 ## Install Filters from File [_legacy_]
 
 ## Reload All Textures [_legacy_]
