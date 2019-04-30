@@ -45,5 +45,35 @@ _These features are considered legacy and will be removed in future versions_
 ### Install Filters from File [_legacy_]
 
 ### Reload All Textures [_legacy_]
+***
+# [Config](#config-menu)
 
+### Save as Startup SLT
+Stores the current session as the Startup file. Images and image sequences are *not* saved with this.
+Slate will refer to this .slt file as the default settings.
+
+### Reload default Slate File
+Reloads the above .slt file
+
+### Load Factory Settings
+Loads the default, factory settings for Slate. Ignores any custom Default .slt files and reverts to the cooked in resource in Slate.
+
+### Show SlateSettings.ini
+Opens the folder where "SlateSettings.ini" can be found in Windows Explorer.
+
+### Go to Folder
+###_This feature is contextual - if a folder is not found, a "SET" prefix will be applied, prompting the user to define the target folder.__
+On click, the corresponding folder will be opened in Windows Explorer.
+
+### Filters
+The folder where user-created filters (.sflt) are stored.
+.sflt files are considered legacy and will be removed in a future update. For a replacement, please see the "Custom Shaders" section.
+
+### Startup
+The start up folder containing cached settings, UI layouts and UI Styles.
+
+### User Shaders
+The folder for Slate to look for Custom Shaders, on program initialization.
+
+### User Presets 
 
