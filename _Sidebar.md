@@ -10,6 +10,10 @@
 * **[General](https://github.com/fdfxalex/Slate-Public/wiki/ui_general)**
 * **[[Menu Bar|Main-Menu]]**
   * [[File|Main-Menu#file-menu]]
+  * [[Config|Main-Menu#config-menu]]
+  * [[Window|Main-Menu#window-menu]]
+  * [[About|Main-Menu#about-menu]]
+  * [[Help|Main-Menu#help-menu]]
 * **Panels**
   * **Image Editing**
     * Layout
