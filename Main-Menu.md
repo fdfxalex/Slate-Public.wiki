@@ -23,14 +23,19 @@ _This feature requires active tiles in the current layout._
 Will save the current flipbook layout as a JSON file, including File paths for each image. JSON key strings can be edited in Slate Settings.
 
 ## Reset Settings
+Resets program settings without clearing the current project. This will reload the Slate default settings and will load your default Layout settings, but will not delete textures.
 
 ## Open Slate
+Open a *.slt* format file, used by Slate to save the project.
 
 ## Open Recent .slt File
+Slate stores a list of your recent projects and can re-open from this list.
 
 ## Save File
+Save the current project to file. Will not export textures.
 
 ## Save As
+Save the current project as a new file name (if already on disk)
 
 ## Install Filters from File [_legacy_]
 
